@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#f4b6d7"
+    >
+
+    <meta
+        name="description"
+        content="A special Raksha Bandhan surprise for Khushi"
+    >
+
+    <title>Khushi's Secret Surprise 💖</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- FLOATING DECORATIONS -->
+    <div class="floating-hearts" aria-hidden="true">
+        <span>💖</span>
+        <span>🌸</span>
+        <span>✨</span>
+        <span>💗</span>
+        <span>🎀</span>
+        <span>🌷</span>
+        <span>💫</span>
+        <span>🦋</span>
+    </div>
+
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+
+        <div
+            class="brand"
+            id="brand"
+            title="Sister Surprise"
+        >
+            🎀 Sister Surprise
+        </div>
+
+        <div class="progress">
+
+            <span id="progressText">
+                Surprise 1 / 15
+            </span>
+
+            <div class="progressLine">
+                <div id="progressBar"></div>
+            </div>
+
+        </div>
+
+        <button
+            id="musicButton"
+            class="music-button"
+            type="button"
+        >
+            🎵
+        </button>
+
+    </header>
+
+
+    <!-- BACKGROUND MUSIC -->
+    <audio
+        id="backgroundMusic"
+        loop
+        preload="auto"
+    ></audio>
+
+
+    <main id="experience">
+
+
+        <!-- ================= PAGE 1 ================= -->
+
+        <section
+            class="page active"
+            data-page="1"
+        >
+
+            <div class="hero-card">
+
+                <div class="sparkle">✦</div>
+
+                <div class="cute-doll">
+                    🧸
+                </div>
+
+                <div class="small-label">
+                    RAKSHA BANDHAN SPECIAL
+                </div>
+
+                <h1>
+                    Hey
+                    <span class="sisterName">
+                        Khushi
+                    </span>
+                    💖
+                </h1>
+
+                <p class="hero-text">
+                    Someone secretly created a tiny digital world just for you...
+                </p>
+
+                <div class="typing-text">
+                    And yes... you are supposed to explore everything. 👀
+                </div>
+
+                <button
+                    class="main-button nextPage"
+                    type="button"
+                >
+                    START MY SURPRISE ✨
+                </button>
+
+                <p class="tiny-note">
+                    ⚠️ Warning: excessive smiling may occur.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PAGE 2 ================= -->
+
+        <section
+            class="page"
+            data-page="2"
+        >
+
+            <div class="glass-card">
+
+                <div class="label">
+                    SECRET LETTER 💌
+                </div>
+
+                <h2>
+                    A little letter is waiting...
+                </h2>
+
+                <p>
+                    But obviously, I won't let you read it that easily. 😌
+                </p>
+
+                <button
+                    id="envelopeButton"
+                    class="envelope"
+                    type="button"
+                >
+                    💌
+
+                    <span>
+                        TAP TO OPEN
+                    </span>
+
+                </button>
+
+                <div
+                    id="letterContent"
+                    class="hidden-message"
+                >
+
+                    <h3>
+                        Dear
+                        <span class="sisterName">
+                            Khushi
+                        </span>
+                        💖
+                    </h3>
+
+                    <p id="letterText"></p>
+
+                </div>
+
+                <button
+                    class="main-button nextPage"
+                    type="button"
+                >
+                    NEXT SURPRISE ✨
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PAGE 3 ================= -->
+
+        <section
+            class="page"
+            data-page="3"
+        >
+
+            <div class="glass-card">
+
+                <div class="label">
+                    PHOTO MAGIC 📸
+                </div>
+
+                <h2>
+                    Tap the photo...
+                </h2>
+
+                <p>
+                    One tap = another photo.
+                </p>
+
+                <div
+                    id="photoViewer"
+                    class="photo-viewer"
+                >
+                    <div class="photo-placeholder">
+                        📸
+                        <small>
+                            Add photos from Admin Panel
+                        </small>
+                    </div>
+                </div>
+
+                <div class="photo-counter">
+
+                    <span id="photoNumber">
+                        0
+                    </span>
+
+                    /
+
+                    <span id="photoTotal">
+                        0
+                    </span>
+
+                </div>
+
+                <p id="photoCaption">
+                    Add your photos from Admin Panel.
+                </p>
+
+                <button
+                    class="main-button nextPage"
+                    type="button"
+                >
+                    CONTINUE 🎀
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PAGE 4 ================= -->
+
+        <section
+            class="page quiz-page"
+            data-page="4"
+        >
+
+            <div class="quiz-card">
+
+                <div class="label">
+                    FAMILY INVESTIGATION 🚨
+                </div>
+
+                <h2>
+                    Who is more dramatic? 😂
+                </h2>
+
+                <p>
+                    Choose carefully.
+                    Your answer will be recorded
+                    in the imaginary family database.
+                </p>
+
+                <div class="quiz-options">
+
+                    <button
+                        class="quiz-option"
+                        data-next="5"
+                        type="button"
+                    >
+                        ME 😇
+                    </button>
+
+                    <button
+                        class="quiz-option"
+                        data-next="5"
+                        type="button"
+                    >
+                        YOU 🎭
+                    </button>
+
+                </div>
+
+                <div class="quiz-result"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PAGE 5 ================= -->
+
+        <section
+            class="page quiz-page"
+            data-page="5"
+        >
+
+            <div class="quiz-card">
+
+                <div class="label">
+                    QUIZ 2 / 5 🍫
+                </div>
+
+                <h2>
+                    Who would finish the snacks first?
+                </h2>
+
+                <div class="quiz-options">
+
+                    <button
+                        class="quiz-option"
+                        data-next="6"
+                        type="button"
+                    >
+                        ME 🍕
+                    </button>
+
+                    <button
+                        class="quiz-option"
+                        data-next="6"
+                        type="button"
+                    >
+                        YOU 🍫
+                    </button>
+
+                </div>
+
+                <div class="quiz-result"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PAGE 6 ================= -->
+
+        <section
+            class="page quiz-page"
+            data-page="6"
+        >
+
+            <div class="quiz-card">
+
+                <div class="label">
+                    QUIZ 3 / 5 👑
+                </div>
+
+                <h2>
+                    Who deserves the crown?
+                </h2>
+
+                <div class="quiz-options">
+
+                    <button
+                        class="quiz-option"
+                        data-next="7"
+                        type="button"
+                    >
+                        ME 👑
+                    </button>
+
+                    <button
+                        class="quiz-option"
+                        data-next="7"
+                        type="button"
+                    >
+                        OBVIOUSLY ME 😌
+                    </button>
+
+                </div>
+
+                <div class="quiz-result"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PAGE 7 ================= -->
+
+        <section
+            class="page quiz-page"
+            data-page="7"
+        >
+
+            <div class="quiz-card">
+
+                <div class="label">
+                    QUIZ 4 / 5 📱
+                </div>
+
+                <h2>
+                    Who takes longer to reply?
+                </h2>
+
+                <div class="quiz-options">
+
+                    <button
+                        class="quiz-option"
+                        data-next="8"
+                        type="button"
+                    >
+                        ME 📱
+                    </button>
+
+                    <button
+                        class="quiz-option"
+                        data-next="8"
+                        type="button"
+                    >
+                        YOU 😂
+                    </button>
+
+                </div>
+
+                <div class="quiz-result"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PAGE 8 ================= -->
+
+        <section
+            class="page quiz-page"
+            data-page="8"
+        >
+
+            <div class="quiz-card">
+
+                <div class="label">
+                    FINAL QUIZ 5 / 5 💖
+                </div>
+
+                <h2>
+                    Who is the cutest?
+                </h2>
+
+                <div class="quiz-options">
+
+                    <button
+                        class="quiz-option"
+                        data-next="9"
+                        type="button"
+                    >
+                        ME 😎
+                    </button>
+
+                    <button
+                        class="quiz-option"
+                        data-next="9"
+                        type="button"
+                    >
+                        YOU 💖
+                    </button>
+
+                </div>
+
+                <div class="quiz-result"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PAGE 9 ================= -->
+
+        <section
+            class="page"
+            data-page="9"
+        >
+
+            <div class="glass-card">
+
+                <div class="label">
+                    MYSTERY GIFT SHOP 🎁
+                </div>
+
+                <h2>
+                    Pick ONE gift
+                </h2>
+
+                <p>
+                    Choose wisely... 👀
+                </p>
+
+                <div class="gift-container">
+
+                    <button
+                        class="gift"
+                        type="button"
+                        data-message="You unlocked 1,000 imaginary chocolates! 🍫"
+                    >
+                        🎁
+                    </button>
+
+                    <button
+                        class="gift"
+                        type="button"
+                        data-message="You unlocked unlimited smiles! 😄"
+                    >
+                        🎀
+                    </button>
+
+                    <button
+                        class="gift"
+                        type="button"
+                        data-message="VIP Sister Status unlocked! 👑"
+                    >
+                        💝
+                    </button>
+
+                </div>
+
+                <div
+                    id="giftMessage"
+                    class="popup-message"
+                >
+                    Your surprise will appear here...
+                </div>
+
+                <button
+                    class="main-button nextPage"
+                    type="button"
+                >
+                    NEXT 🎀
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PAGE 10 ================= -->
+
+        <section
+            class="page"
+            data-page="10"
+        >
+
+            <div class="glass-card">
+
+                <div class="label">
+                    SECRET MESSAGE WALL 💬
+                </div>
+
+                <h2>
+                    Find the hidden messages
+                </h2>
+
+                <p>
+                    Tap the bubbles.
+                </p>
+
+                <div class="message-bubbles">
+
+                    <button
+                        type="button"
+                        data-message="You make ordinary days brighter. ✨"
+                    >
+                        💖
+                    </button>
+
+                    <button
+                        type="button"
+                        data-message="Official family rule: save the best snacks. 🍫"
+                    >
+                        🍫
+                    </button>
+
+                    <button
+                        type="button"
+                        data-message="Achievement unlocked: Very Special Sister. 🏆"
+                    >
+                        🏆
+                    </button>
+
+                    <button
+                        type="button"
+                        data-message="You deserve a giant smile today. 🌷"
+                    >
+                        🌷
+                    </button>
+
+                    <button
+                        type="button"
+                        data-message="Bonus smile detected! 😄"
+                    >
+                        😊
+                    </button>
+
+                </div>
+
+                <div
+                    id="bubbleMessage"
+                    class="popup-message"
+                >
+                    Tap any bubble...
+                </div>
+
+                <button
+                    class="main-button nextPage"
+                    type="button"
+                >
+                    CONTINUE ✨
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PAGE 11 ================= -->
+
+        <section
+            class="page"
+            data-page="11"
+        >
+
+            <div class="glass-card">
+
+                <div class="label">
+                    OFFICIAL SISTER AWARDS 🏆
+                </div>
+
+                <h2>
+                    Congratulations!
+                </h2>
+
+                <div class="award-list">
+
+                    <div class="award">
+                        <div>👑</div>
+
+                        <strong>
+                            Queen of the Day
+                        </strong>
+
+                        <small>
+                            Automatically granted.
+                        </small>
+                    </div>
+
+                    <div class="award">
+                        <div>😂</div>
+
+                        <strong>
+                            Certified Trouble Maker
+                        </strong>
+
+                        <small>
+                            Evidence remains classified.
+                        </small>
+                    </div>
+
+                    <div class="award">
+                        <div>💖</div>
+
+                        <strong>
+                            Most Special Sister
+                        </strong>
+
+                        <small>
+                            No objections accepted.
+                        </small>
+                    </div>
+
+                </div>
+
+                <button
+                    class="main-button nextPage"
+                    type="button"
+                >
+                    ACCEPT MY AWARDS 👑
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PAGE 12 ================= -->
+
+        <section
+            class="page"
+            data-page="12"
+        >
+
+            <div class="glass-card">
+
+                <div class="label">
+                    COMPLIMENT MACHINE ✨
+                </div>
+
+                <h2>
+                    Need a compliment?
+                </h2>
+
+                <div
+                    id="complimentText"
+                    class="compliment"
+                >
+                    Press the button...
+                </div>
+
+                <button
+                    id="complimentButton"
+                    class="main-button"
+                    type="button"
+                >
+                    TELL ME SOMETHING NICE 💖
+                </button>
+
+                <button
+                    class="secondary-button nextPage"
+                    type="button"
+                >
+                    OKAY, ENOUGH 😂
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PAGE 13 ================= -->
+
+        <section
+            class="page"
+            data-page="13"
+        >
+
+            <div class="glass-card">
+
+                <div class="label">
+                    FINAL SURPRISE ⏳
+                </div>
+
+                <h2>
+                    Something special is waiting...
+                </h2>
+
+                <div
+                    id="countdown"
+                    class="countdown"
+                >
+                    3
+                </div>
+
+                <button
+                    id="revealButton"
+                    class="main-button"
+                    type="button"
+                >
+                    REVEAL ✨
+                </button>
+
+                <div
+                    id="finalMessage"
+                    class="final-message hidden"
+                >
+
+                    <h2>
+                        You made it! 🎉
+                    </h2>
+
+                    <p>
+                        You explored the whole little
+                        surprise world!
+                        And now there is one final gift
+                        waiting for you. 💖
+                    </p>
+
+                </div>
+
+                <button
+                    id="certificateButton"
+                    class="main-button hidden"
+                    type="button"
+                >
+                    OPEN MY CERTIFICATE 📜
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PAGE 14 ================= -->
+
+        <section
+            class="page"
+            data-page="14"
+        >
+
+            <div class="glass-card large-message">
+
+                <div class="label">
+                    ONE LAST MESSAGE 💖
+                </div>
+
+                <div class="mega-text">
+
+                    <span>
+                        Happy
+                    </span>
+
+                    <span>
+                        Raksha
+                    </span>
+
+                    <span>
+                        Bandhan! 🎀
+                    </span>
+
+                </div>
+
+                <p class="final-paragraph">
+
+                    Dear
+                    <span class="sisterName">
+                        Khushi
+                    </span>,
+
+                    <br><br>
+
+                    May you always keep smiling,
+                    keep shining and keep being
+                    wonderfully you. 🌸
+
+                    <br><br>
+
+                    This little website is just a
+                    small digital surprise made to
+                    bring a smile to your face. 💖
+
+                </p>
+
+                <button
+                    class="main-button nextPage"
+                    type="button"
+                >
+                    OPEN FINAL CERTIFICATE 📜
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PAGE 15 ================= -->
+
+        <section
+            class="page certificate-page"
+            data-page="15"
+        >
+
+            <div class="certificate">
+
+                <div class="certificate-stars">
+                    ✦ ✦ ✦
+                </div>
+
+                <div class="certificate-small">
+                    OFFICIAL RAKSHA BANDHAN CERTIFICATE
+                </div>
+
+                <h1>
+                    Certificate of Appreciation
+                </h1>
+
+                <p>
+                    This certificate is proudly presented to
+                </p>
+
+                <div
+                    class="certificate-name sisterName"
+                >
+                    Khushi
+                </div>
+
+                <p>
+                    for being officially recognised as
+                </p>
+
+                <h2>
+                    ⭐ The Most Special Sister ⭐
+                </h2>
+
+                <p>
+                    May your life always be filled with
+                    happiness, laughter, success and
+                    beautiful moments.
+                </p>
+
+                <div class="laurel">
+                    ❦ ❦ ❦
+                </div>
+
+                <div class="certificate-signatures">
+
+                    <div>
+                        <strong id="certificateGiver">
+                            Shivam
+                        </strong>
+
+                        <small>
+                            Brother
+                        </small>
+                    </div>
+
+                    <div>
+                        <strong id="certificateDate">
+                            2026
+                        </strong>
+
+                        <small>
+                            Raksha Bandhan
+                        </small>
+                    </div>
+
+                </div>
+
+                <div class="certificate-seal">
+                    💖
+                    <span>
+                        SPECIAL
+                    </span>
+                </div>
+
+            </div>
+
+
+            <div class="certificate-buttons">
+
+                <button
+                    id="replayButton"
+                    class="main-button"
+                    type="button"
+                >
+                    🔄 EXPERIENCE AGAIN
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- SECRET ADMIN CORNER -->
+    <button
+        id="secretAdminCorner"
+        aria-label="Admin"
+        type="button"
+    >
+    </button>
+
+
+    <!-- ================= ADMIN MODAL ================= -->
+
+    <div
+        id="adminModal"
+        class="admin-modal hidden"
+    >
+
+        <div class="admin-panel">
+
+            <button
+                id="closeAdmin"
+                class="close-admin"
+                type="button"
+            >
+                ×
+            </button>
+
+
+            <!-- LOGIN -->
+
+            <div id="adminLogin">
+
+                <div class="admin-icon">
+                    🔐
+                </div>
+
+                <h2>
+                    Private Admin Panel
+                </h2>
+
+                <p>
+                    Only the creator can edit this website.
+                </p>
+
+                <label>
+                    Admin Password
+                </label>
+
+                <input
+                    id="adminPassword"
+                    type="password"
+                    placeholder="Enter password"
+                    autocomplete="off"
+                >
+
+                <button
+                    id="adminLoginButton"
+                    class="main-button"
+                    type="button"
+                >
+                    LOGIN 🔐
+                </button>
+
+            </div>
+
+
+            <!-- DASHBOARD -->
+
+            <div
+                id="adminDashboard"
+                class="hidden"
+            >
+
+                <h2>
+                    ⚙️ Admin Dashboard
+                </h2>
+
+                <p>
+                    यहां से website की information बदल सकते हो।
+                </p>
+
+
+                <h3>
+                    👤 Profile
+                </h3>
+
+                <label>
+                    Sister Name
+                </label>
+
+                <input
+                    id="adminSisterName"
+                    type="text"
+                >
+
+
+                <label>
+                    Your Name
+                </label>
+
+                <input
+                    id="adminMyName"
+                    type="text"
+                >
+
+
+                <label>
+                    Welcome Message
+                </label>
+
+                <textarea
+                    id="adminWelcome"
+                ></textarea>
+
+
+                <label>
+                    Secret Letter
+                </label>
+
+                <textarea
+                    id="adminLetter"
+                ></textarea>
+
+
+                <h3>
+                    📸 Photos
+                </h3>
+
+                <p class="admin-help">
+                    हर photo का direct image URL
+                    अलग line में डालो।
+                </p>
+
+                <textarea
+                    id="adminPhotos"
+                    placeholder="https://example.com/photo1.jpg
+https://example.com/photo2.jpg
+https://example.com/photo3.jpg"
+                ></textarea>
+
+
+                <h3>
+                    🎵 Music
+                </h3>
+
+                <label>
+                    Music URL
+                </label>
+
+                <input
+                    id="adminMusic"
+                    type="url"
+                    placeholder="https://example.com/music.mp3"
+                >
+
+
+                <label>
+                    Music Volume
+                </label>
+
+                <input
+                    id="adminVolume"
+                    type="range"
+                    min="0"
+                    max="1"
+                    step="0.05"
+                    value="0.65"
+                >
+
+
+                <div class="admin-buttons">
+
+                    <button
+                        id="saveAdmin"
+                        class="main-button"
+                        type="button"
+                    >
+                        💾 SAVE EVERYTHING
+                    </button>
+
+                    <button
+                        id="resetAdmin"
+                        class="secondary-button"
+                        type="button"
+                    >
+                        🔄 RESET
+                    </button>
+
+                </div>
+
+
+                <p class="admin-warning">
+                    ⚠️ यह simple client-side admin है।
+                    Password website source में मौजूद है,
+                    इसलिए इसे high-security system न समझें।
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="app.js"></script>
+
+</body>
+</html>
